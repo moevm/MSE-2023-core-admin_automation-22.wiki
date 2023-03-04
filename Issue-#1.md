@@ -2,7 +2,7 @@
 
 ```java
 @Bean
-    public DiscordClient discordClient(@Value("${discord.token}") String token) {
+public DiscordClient discordClient(@Value("${discord.token}") String token) {
         return DiscordClient.create(token);
 }
 ```
